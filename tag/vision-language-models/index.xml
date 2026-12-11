@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Vision-Language Models | VIS Lab</title>
+    <link>https://ivi.fnwi.uva.nl/vislab/tag/vision-language-models/</link>
+      <atom:link href="https://ivi.fnwi.uva.nl/vislab/tag/vision-language-models/index.xml" rel="self" type="application/rss+xml" />
+    <description>Vision-Language Models</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://ivi.fnwi.uva.nl/vislab/images/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_3.png</url>
+      <title>Vision-Language Models</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/tag/vision-language-models/</link>
+    </image>
+    
+    <item>
+      <title>Hyperbolic Concept Bottleneck Models</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/publication/swasti-neurips-2026/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://ivi.fnwi.uva.nl/vislab/publication/swasti-neurips-2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>No Free Robustness: On Bolting Hyperbolic Heads onto Frozen Vision Foundation Models</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/publication/swasti-eccvw-2026/</link>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://ivi.fnwi.uva.nl/vislab/publication/swasti-eccvw-2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Adapting Vision-Language Models for E-Commerce Understanding at Scale</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/publication/cees-eacl-2026/</link>
+      <pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://ivi.fnwi.uva.nl/vislab/publication/cees-eacl-2026/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>
