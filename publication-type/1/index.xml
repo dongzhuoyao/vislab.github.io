@@ -13,6 +13,14 @@
     </image>
     
     <item>
+      <title>Follow the Mean: Reference-Guided Flow Matching</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/publication/pedro-neurips-2026/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://ivi.fnwi.uva.nl/vislab/publication/pedro-neurips-2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Hyperbolic Concept Bottleneck Models</title>
       <link>https://ivi.fnwi.uva.nl/vislab/publication/swasti-neurips-2026/</link>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
@@ -53,6 +61,14 @@
     </item>
     
     <item>
+      <title>SEVERE&#43;&#43;: Evaluating Benchmark Sensitivity in Generalization of Video Representation Learning</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/publication/cees-ijcv-2026/</link>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://ivi.fnwi.uva.nl/vislab/publication/cees-ijcv-2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Human-AI Collaboration in Proximal Early Caries Lesion Detection: Potential Benefits for Novices and Potential Risks for Experts</title>
       <link>https://ivi.fnwi.uva.nl/vislab/publication/pascal-caries-research-2026/</link>
       <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
@@ -69,10 +85,50 @@
     </item>
     
     <item>
+      <title>Fourier Self-Supervision for Fine-Grained Generalized Category Discovery</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/publication/cees-eccv-2026-2/</link>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://ivi.fnwi.uva.nl/vislab/publication/cees-eccv-2026-2/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>LoViT: Intrinsic Lorentz Vision Transformer</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/publication/gowreesh-eccv-w-2026/</link>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://ivi.fnwi.uva.nl/vislab/publication/gowreesh-eccv-w-2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>No Free Robustness: On Bolting Hyperbolic Heads onto Frozen Vision Foundation Models</title>
       <link>https://ivi.fnwi.uva.nl/vislab/publication/swasti-eccvw-2026/</link>
       <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
       <guid>https://ivi.fnwi.uva.nl/vislab/publication/swasti-eccvw-2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>See Only When Needed: Context-Aware Attention Intervention for Hallucination-Free LVLMs</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/publication/cees-eccv-2026-4/</link>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://ivi.fnwi.uva.nl/vislab/publication/cees-eccv-2026-4/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Structured-Noise Masked Modeling for Video, Audio and Beyond</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/publication/cees-eccv-2026/</link>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://ivi.fnwi.uva.nl/vislab/publication/cees-eccv-2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Towards Benign Memory Forgetting for Selective Multimodal Large Language Model Unlearning</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/publication/cees-eccv-2026-3/</link>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://ivi.fnwi.uva.nl/vislab/publication/cees-eccv-2026-3/</guid>
       <description></description>
     </item>
     
@@ -129,6 +185,38 @@
       <link>https://ivi.fnwi.uva.nl/vislab/publication/iris-plos-computational-biology-2026/</link>
       <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
       <guid>https://ivi.fnwi.uva.nl/vislab/publication/iris-plos-computational-biology-2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Hyperbolic Learning with Supervision from any Granularity</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/publication/mina-aistats-2026/</link>
+      <pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://ivi.fnwi.uva.nl/vislab/publication/mina-aistats-2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Hyperbolic Part-Whole Image Segmentation</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/publication/mina-aistats-2026-2/</link>
+      <pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://ivi.fnwi.uva.nl/vislab/publication/mina-aistats-2026-2/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>REALM: A Real-to-Sim Validated Benchmark for Generalization in Robotic Manipulation</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/publication/cees-ieee-robotics-and-automation-letters-2026/</link>
+      <pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://ivi.fnwi.uva.nl/vislab/publication/cees-ieee-robotics-and-automation-letters-2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>The Sound of Water: Inferring Physical Properties from Pouring Liquids</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/publication/cees-tpami-2026/</link>
+      <pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://ivi.fnwi.uva.nl/vislab/publication/cees-tpami-2026/</guid>
       <description></description>
     </item>
     
@@ -229,10 +317,26 @@
     </item>
     
     <item>
+      <title>QUOTA: Quantifying Objects with Text-to-Image Models for Any Domain</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/publication/wenfang-wacv-2026/</link>
+      <pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://ivi.fnwi.uva.nl/vislab/publication/wenfang-wacv-2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>GateRA: Token-Aware Modulation for Parameter-Efficient Fine-Tuning</title>
       <link>https://ivi.fnwi.uva.nl/vislab/publication/cees-aaai-2026/</link>
       <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
       <guid>https://ivi.fnwi.uva.nl/vislab/publication/cees-aaai-2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>LoTeR: Localized text prompt refinement for zero-shot referring image segmentation</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/publication/cees-cviu-2026/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://ivi.fnwi.uva.nl/vislab/publication/cees-cviu-2026/</guid>
       <description></description>
     </item>
     

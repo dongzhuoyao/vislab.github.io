@@ -21,6 +21,22 @@
     </item>
     
     <item>
+      <title>Fourier Self-Supervision for Fine-Grained Generalized Category Discovery</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/publication/cees-eccv-2026-2/</link>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://ivi.fnwi.uva.nl/vislab/publication/cees-eccv-2026-2/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Structured-Noise Masked Modeling for Video, Audio and Beyond</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/publication/cees-eccv-2026/</link>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://ivi.fnwi.uva.nl/vislab/publication/cees-eccv-2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>MoAlign: Motion-Centric Representation Alignment for Video Diffusion Models</title>
       <link>https://ivi.fnwi.uva.nl/vislab/publication/aritra-iclr-2026/</link>
       <pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
@@ -41,6 +57,14 @@
       <link>https://ivi.fnwi.uva.nl/vislab/publication/wenfang-iclr-2026/</link>
       <pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
       <guid>https://ivi.fnwi.uva.nl/vislab/publication/wenfang-iclr-2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>QUOTA: Quantifying Objects with Text-to-Image Models for Any Domain</title>
+      <link>https://ivi.fnwi.uva.nl/vislab/publication/wenfang-wacv-2026/</link>
+      <pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://ivi.fnwi.uva.nl/vislab/publication/wenfang-wacv-2026/</guid>
       <description></description>
     </item>
     
